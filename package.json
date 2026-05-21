@@ -1,0 +1,21 @@
+{
+  "name": "ethereal-orb",
+  "version": "1.0.0",
+  "description": "Cross-platform desktop app with animated sound-reactive orb",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev"
+  },
+  "keywords": [
+    "electron",
+    "audio",
+    "visualization",
+    "orb"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^41.2.1"
+  }
+}

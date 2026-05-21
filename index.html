@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ethereal Orb</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Window Controls -->
+  <div class="window-controls">
+    <button id="minimize-btn" class="control-btn">−</button>
+    <button id="maximize-btn" class="control-btn">□</button>
+    <button id="close-btn" class="control-btn close">×</button>
+  </div>
+
+  <!-- Main Container -->
+  <div class="container">
+    <!-- Canvas for the orb -->
+    <canvas id="orb-canvas"></canvas>
+
+    <!-- Controls Panel -->
+    <div class="controls-panel">
+      <div class="control-group">
+        <label for="transparency-slider">
+          <span>Window Opacity</span>
+          <span id="transparency-value">80%</span>
+        </label>
+        <input type="range" id="transparency-slider" min="20" max="100" value="80">
+      </div>
+
+      <div class="control-group">
+        <label for="orb-speed-slider">
+          <span>Rotation Speed</span>
+          <span id="speed-value">1.0x</span>
+        </label>
+        <input type="range" id="orb-speed-slider" min="0" max="30" value="10">
+      </div>
+
+      <div class="control-group">
+        <label for="sensitivity-slider">
+          <span>Audio Sensitivity</span>
+          <span id="sensitivity-value">1.0x</span>
+        </label>
+        <input type="range" id="sensitivity-slider" min="5" max="30" value="15">
+      </div>
+
+      <div class="control-group">
+        <button id="audio-toggle" class="action-btn">Enable Microphone</button>
+        <div id="audio-status" class="status-indicator"></div>
+      </div>
+    </div>
+
+    <!-- App Title -->
+    <div class="app-title">
+      <h1>SLICKSYS ORB</h1>
+      <p class="subtitle">The All Knowing AI</p>
+    </div>
+  </div>
+
+  <script src="orb.js"></script>
+</body>
+</html>
